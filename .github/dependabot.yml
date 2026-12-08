@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directories:
+      - "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      maven-minor-and-patch:
+        applies-to: "version-updates"
+        update-types:
+          - "patch"
+          - "minor"
